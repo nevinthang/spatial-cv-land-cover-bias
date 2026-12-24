@@ -109,10 +109,10 @@ BLOO ran on only 10 replications with 30 validation points per realisation, whic
 - Roberts, D. R., et al. (2017). Cross-validation strategies for data with temporal, spatial, hierarchical, or phylogenetic structure. *Ecography, 40*(8), 913–929.
 - Wadoux, A. M. J.-C., Heuvelink, G. B. M., de Bruin, S., & Brus, D. J. (2021). Spatial cross-validation is not the right way to evaluate map accuracy. *Ecological Modelling, 457*, 109692.
 
-## Author
+## Author and supervisors
 
-**Nevin Thang**
+**Author:** Nevin Thang
 
-## License and citation
-
-TODO: add a license (for example MIT for code) and a citation entry once the manuscript is public.
+**Supervisors (Dosen Pembimbing):**
+- Dr.Eng. Laksmita Rahadianti, S.Kom., M.Sc.
+- Aruni Yasmin Azizah, S.Kom., M.Comp.Sc.
